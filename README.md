@@ -1,3 +1,5 @@
+> kai-harness grew into **Hexaship**: your coding agents, run like a delivery team. → https://github.com/hexaship/hexaship
+
 # Kai
 
 **An AI engineering team that works your GitHub board while you sleep, and only merges what it can prove is safe.**
